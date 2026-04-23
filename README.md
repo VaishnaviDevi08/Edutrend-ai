@@ -1,0 +1,2 @@
+# trendai
+"# Edutrend-AI" 
